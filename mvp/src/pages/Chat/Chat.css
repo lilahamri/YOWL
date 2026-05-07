@@ -1,0 +1,129 @@
+/* ---------- FULL PAGE BACKGROUND (comme .auth) ---------- */
+.chat-wrapper {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background:
+    radial-gradient(50% 70% at 50% 20%, rgba(255, 0, 0, 0.25), transparent),
+    radial-gradient(80% 80% at 50% 120%, rgba(255, 0, 0, 0.15), transparent),
+    #050507;
+}
+
+/* ---------- CHAT FRAME (COMME .auth-frame) ---------- */
+.chat-frame {
+  width: 360px;
+  height: 760px;
+  border-radius: 40px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+
+  background:
+    radial-gradient(70% 60% at 50% 10%, rgba(255, 0, 0, 0.18), transparent),
+    radial-gradient(70% 90% at 50% 90%, rgba(255, 0, 0, 0.12), transparent),
+    #08080d;
+
+  box-shadow:
+    0 0 40px rgba(255, 0, 0, 0.25) inset,
+    0 0 50px rgba(0, 0, 0, 0.7);
+}
+
+/* ---------- HEADER ---------- */
+.chat-header {
+  padding: 16px;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 0, 0, 0.2);
+}
+
+.chat-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  margin-right: 12px;
+  object-fit: cover;
+}
+
+.chat-header h3 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 600;
+  color: white;
+}
+
+.chat-header span {
+  margin: 0;
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+/* ---------- BODY ---------- */
+.chat-body {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ---------- MESSAGE BUBBLES ---------- */
+.bubble {
+  max-width: 75%;
+  padding: 10px 14px;
+  border-radius: 18px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.bubble.her {
+  align-self: flex-start;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.bubble.me {
+  align-self: flex-end;
+  background: linear-gradient(180deg, #ff1c1c, #b00000);
+}
+
+.time {
+  font-size: 10px;
+  opacity: 0.6;
+  margin-top: 4px;
+  text-align: right;
+}
+
+/* ---------- INPUT ---------- */
+.chat-input {
+  display: flex;
+  padding: 12px;
+  background: rgba(0, 0, 0, 0.55);
+  border-top: 1px solid rgba(255, 0, 0, 0.2);
+}
+
+.chat-input input {
+  flex: 1;
+  height: 45px;
+  border: none;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 0 14px;
+  color: white;
+  font-size: 14px;
+}
+
+.chat-input button {
+  width: 46px;
+  height: 46px;
+  border: none;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #ff1c1c, #b00000);
+  color: white;
+  margin-left: 8px;
+  font-size: 18px;
+  cursor: pointer;
+}

@@ -1,0 +1,315 @@
+/* PAGE BACKGROUND */
+.step-page {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background:
+    radial-gradient(50% 70% at 50% 20%, rgba(255, 0, 0, 0.25), transparent),
+    radial-gradient(80% 80% at 50% 120%, rgba(255, 0, 0, 0.15), transparent),
+    #050507;
+}
+
+/* FRAME (PHONE STYLE) */
+.step-frame {
+  width: 360px;
+  min-height: 760px;
+  border-radius: 40px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+
+  background:
+    radial-gradient(70% 60% at 50% 10%, rgba(255, 0, 0, 0.18), transparent),
+    radial-gradient(70% 90% at 50% 90%, rgba(255, 0, 0, 0.12), transparent),
+    #08080d;
+
+  box-shadow:
+    0 0 40px rgba(255, 0, 0, 0.25) inset,
+    0 0 50px rgba(0, 0, 0, 0.7);
+}
+
+/* HEADER (ÉTAPE / PROGRESS BAR) */
+.step-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.step-progress-text {
+  color: #d6d6d6;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.step-progress-bar {
+  flex: 1;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.bar {
+  height: 100%;
+  background: #ff2a2a;
+  border-radius: 10px;
+}
+
+.bar-33 { width: 33%; }
+.bar-67 { width: 67%; }
+.bar-100 { width: 100%; }
+
+.step-percent {
+  color: #ff2a2a;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* ICONS */
+.step-icon,
+.step-icon-heart,
+.step-icon-fire {
+  width: 70px;
+  height: 70px;
+  margin: 20px auto 10px;
+  border-radius: 18px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(180deg, #ff2b2b, #c30000);
+  box-shadow:
+    0 15px 40px rgba(255, 0, 0, 0.4),
+    inset 0 0 6px rgba(255, 255, 255, 0.25);
+}
+
+.step-icon i,
+.step-icon-heart i,
+.step-icon-fire i {
+  font-size: 28px;
+  color: white;
+}
+
+/* TITLES */
+.step-title {
+  color: white;
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  margin-top: 6px;
+}
+
+.step-sub {
+  text-align: center;
+  font-size: 13px;
+  color: #c8c8c8;
+  margin-bottom: 25px;
+}
+
+.step-counter {
+  text-align: center;
+  font-size: 12px;
+  color: #ff3b3b;
+  margin-bottom: 14px;
+}
+
+/* INPUTS */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.input-group label {
+  color: #ff3b3b;
+  font-size: 12px;
+  margin-bottom: 6px;
+}
+
+.input-group input,
+.input-group select,
+.single-input {
+  height: 48px;
+  width: 100%;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.04);
+  color: white;
+  padding: 0 14px;
+  font-size: 14px;
+}
+
+.input-group input::placeholder,
+.single-input::placeholder {
+  color: #777;
+}
+
+select {
+  appearance: none;
+  background-image: url("data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYiIGhlaWdodD0iOCIgdmlld0JveD0iMCAwIDE2IDgiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTEgMUw4IDdMMTUgMSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9zdmc+");
+  background-position: calc(100% - 14px) center;
+  background-repeat: no-repeat;
+}
+
+/* TWO INPUTS ROW */
+.input-row {
+  width: 100%;
+  display: flex;
+  gap: 10px;
+}
+
+.input-row input {
+  flex: 1;
+}
+
+/* SECTION TITLES */
+.section-title {
+  font-size: 12px;
+  color: #d6d6d6;
+  margin: 12px 0 6px;
+}
+
+/* BUTTON CHOICES */
+.choice-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.choice-btn {
+  flex: 1;
+  min-width: 80px;
+  height: 40px;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.05);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.choice-btn:hover {
+  background: rgba(255, 80, 80, 0.25);
+  border-color: rgba(255, 80, 80, 0.6);
+}
+
+/* GRID OF HATES */
+.hate-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.hate-btn {
+  padding: 10px 16px;
+  background: rgba(255, 255, 255, 0.05);
+  color: white;
+  border-radius: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.hate-btn:hover {
+  background: rgba(255, 80, 80, 0.25);
+  border-color: rgba(255, 80, 80, 0.6);
+}
+
+/* BUTTONS */
+/* SELECTED HATE BUTTON */
+.hate-btn.active {
+  background: rgba(255, 60, 60, 0.28);
+  border-color: rgba(255, 60, 60, 0.7);
+  color: #ff4444;
+  font-weight: 600;
+  box-shadow: 0 0 8px rgba(255, 40, 40, 0.4);
+}
+
+/* --- BOUTONS STEP : CENTRÉS + PLUS BEAUX + COHÉRENTS --- */
+
+.btn {
+  width: 100%;
+  max-width: 240px;          /* 🔥 largeur identique à Landing */
+  height: 55px;
+  border-radius: 40px;
+  border: none;
+  font-size: 15px;
+  font-weight: 700;
+
+  display: block;            /* nécessaire pour centrer */
+  margin: 18px auto 0;       /* 🔥 centré parfaitement */
+  cursor: pointer;
+
+  transition: 0.15s ease;
+}
+
+.primary {
+  background: linear-gradient(180deg, #ff1c1c, #c30000);
+  color: white;
+  box-shadow: 0 12px 25px rgba(255, 0, 0, 0.3);
+}
+
+.primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 35px rgba(255, 0, 0, 0.35);
+}
+
+/* BOUTON RETOUR */
+.back {
+  width: auto;                     /* texte “RETOUR” plus petit */
+  padding: 10px 20px;
+  margin: 10px auto 0;             /* 🔥 centré */
+  background: transparent;
+  color: #d0d0d0;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.back:hover {
+  opacity: 0.6;
+}
+
+/* BOUTON DÉSACTIVÉ */
+.btn.disabled {
+  max-width: 240px;
+  background: rgba(255, 255, 255, 0.05);
+  color: #777;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+.input-row{
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.input-row input{
+  width: 100%;
+  min-width: 0;                 /* <- IMPORTANT anti overflow */
+  height: 48px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.05); /* foncé, pas blanc */
+  color: #fff;
+  font-size: 14px;
+  padding: 0 14px;
+}
+.choice-btn.selected {
+  background-color: #ff4b6e;
+  color: white;
+  border-color: #ff4b6e;
+}
+
+@media (max-width: 360px){
+  .input-row{
+    grid-template-columns: 1fr;  /* en très petit écran: Min puis Max en dessous */
+  }
+}

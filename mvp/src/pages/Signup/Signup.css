@@ -1,0 +1,149 @@
+/* GLOBAL AUTH LAYOUT */
+.auth {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background:
+    radial-gradient(50% 70% at 50% 20%, rgba(255, 0, 0, 0.25), transparent),
+    radial-gradient(80% 80% at 50% 120%, rgba(255, 0, 0, 0.15), transparent),
+    #050507;
+}
+
+
+.auth-frame {
+  width: 360px;
+  height: 760px;
+  border-radius: 40px;
+  padding: 28px;
+
+  background:
+    radial-gradient(70% 60% at 50% 10%, rgba(255, 0, 0, 0.20), transparent),
+    radial-gradient(70% 90% at 50% 90%, rgba(255, 0, 0, 0.10), transparent),
+    #08080d;
+
+  box-shadow:
+    0 0 40px rgba(255, 0, 0, 0.3) inset,
+    0 0 60px rgba(0, 0, 0, 0.7);
+
+  /* 🔥 Ajoute ceci pour centrer tout parfaitement */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* RETOUR */
+.back-btn {
+  background: none;
+  border: none;
+  color: #d0d0d0;
+  font-size: 15px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  opacity: 0.8;
+}
+
+/* LOGO */
+.logo-card {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto;
+  margin-bottom: 20px;
+
+  border-radius: 18px;
+  background: linear-gradient(180deg, #ff2b2b, #c30000);
+  box-shadow:
+    0 12px 32px rgba(255, 0, 0, 0.35),
+    inset 0 0 4px rgba(255, 255, 255, 0.25);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* TITRE */
+.auth-title {
+  color: white;
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+
+.auth-sub {
+  text-align: center;
+  color: #c8c8c8;
+  font-size: 13px;
+  max-width: 260px;
+  margin: 0 auto 20px;
+}
+
+/* INPUT GROUP */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 14px;
+}
+
+.input-group label {
+  color: #ff3b3b;
+  font-size: 12px;
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+.input-group input {
+  height: 48px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.03);
+  padding: 0 14px;
+  color: white;
+  font-size: 14px;
+}
+
+.input-group input::placeholder {
+  color: #777;
+}
+
+/* BUTTON */
+.btn {
+  width: 100%;
+  height: 55px;
+  border-radius: 40px;
+  border: none;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.primary {
+  background: linear-gradient(180deg, #ff1c1c, #c30000);
+  color: white;
+  box-shadow: 0 12px 25px rgba(255, 0, 0, 0.3);
+}
+
+/* SWITCH */
+.switch {
+  text-align: center;
+  margin-top: 14px;
+  color: #b5b5b5;
+  font-size: 13px;
+}
+
+.switch span {
+  color: #ff3b3b;
+  cursor: pointer;
+}
+
+/* SECURE */
+.secure {
+  margin-top: auto;
+  text-align: center;
+  color: #6b6b6b;
+  font-size: 11px;
+  letter-spacing: 1px;
+}

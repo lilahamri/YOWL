@@ -1,0 +1,122 @@
+.match-popup-page {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background:
+    radial-gradient(50% 70% at 50% 20%, rgba(255, 0, 0, 0.25), transparent),
+    radial-gradient(80% 80% at 50% 120%, rgba(255, 0, 0, 0.20), transparent),
+    #050507;
+}
+
+.match-popup-card {
+  width: 360px;
+  height: 760px;
+  border-radius: 40px;
+  padding: 28px;
+  text-align: center;
+  color: white;
+
+  background:
+    radial-gradient(70% 60% at 50% 10%, rgba(255, 0, 0, 0.25), transparent),
+    radial-gradient(70% 90% at 50% 90%, rgba(255, 0, 0, 0.15), transparent),
+    #08080d;
+
+  box-shadow:
+    0 0 40px rgba(255, 0, 0, 0.3) inset,
+    0 0 60px rgba(0, 0, 0, 0.7);
+}
+
+.match-title {
+  font-size: 22px;
+  margin-top: 30px;
+  font-weight: 600;
+}
+
+.match-subtitle {
+  font-size: 32px;
+  font-weight: 800;
+  color: #ff3b3b;
+  margin-top: -10px;
+}
+
+.match-photos {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+
+.photo-left {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ff3b3b;
+}
+
+.photo-circle {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 3px solid #ff3b3b;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.photo-name {
+  color: #ff3b3b;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.match-icon {
+  font-size: 30px;
+  color: #ff3b3b;
+}
+
+.match-box {
+  background: rgba(255, 0, 0, 0.15);
+  border: 1px solid rgba(255, 0, 0, 0.30);
+  margin: 40px auto;
+  padding: 18px;
+  width: 90%;
+  border-radius: 16px;
+}
+
+.match-box-title {
+  font-size: 12px;
+  color: #c7c7c7;
+  margin-bottom: 6px;
+}
+
+.match-box-flag {
+  font-size: 16px;
+  font-weight: 600;
+  color: #ff3b3b;
+}
+
+.btn-discuss {
+  width: 100%;
+  max-width: 260px;
+  height: 55px;
+  border-radius: 40px;
+  border: none;
+  background: linear-gradient(180deg, #ff1c1c, #c30000);
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  margin: 20px auto 10px;
+  cursor: pointer;
+}
+
+.continue-text {
+  margin-top: 10px;
+  color: #c7c7c7;
+  font-size: 12px;
+  cursor: pointer;
+}
